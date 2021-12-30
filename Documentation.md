@@ -160,16 +160,16 @@ gwater.SetConfig("viscosity", 10)
 ## EXAMPLES OF SPAWNCUBE AND SPAWNCUBEEXACT:
 1. `gwater.SpawnCube(pos, Vector(2, 2, 2), gwater.GetRadius(), Vector())`
 2. `gwater.SpawnCubeExact(pos, Vector(2, 2, 2), gwater.GetRadius(), Vector())`
-(Vector(2, 2, 2) is the size)
-(Vector(1, 1, 10) would spawn a rectangle with 1x1 size and 10 units tall)
+(Vector(2, 2, 2) is the size)  
+(Vector(1, 1, 10) would spawn a rectangle with 1x1 size and 10 units tall)  
 (x is the center, o is particles created from func)
 
-1. spawned like a radius, 2 units from origin
-ooooo
-ooooo
-ooxoo
-ooooo
-ooooo
+1. spawned like a radius, 2 units from origin  
+ooooo  
+ooooo  
+ooxoo  
+ooooo  
+ooooo  
 
 2. cube is spawned with exact size of 2x2x2
 oo
