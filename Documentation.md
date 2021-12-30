@@ -113,10 +113,12 @@ Sets the simulation gravity to direction `dir`
 
 ## Vector gwater.GetGravity()
 Returns the simulation gravity in form of a directional vector.
+  
+  
+***
 
-
-
---- DEPRECATED / INTERNAL FUNCTIONS (They exist, but you probably shouldn't use them) ---
+  
+# DEPRECATED / INTERNAL FUNCTIONS (They exist, but you probably shouldn't use them)
 
 ## int gwater.RenderParticles()
 This function renders all of the particles and returns the total amount of particles.  
