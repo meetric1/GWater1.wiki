@@ -171,9 +171,9 @@ ooxoo
 ooooo  
 ooooo  
 
-2. cube is spawned with exact size of 2x2x2
-oo
-xo
+2. cube is spawned with exact size of 2x2x2  
+oo  
+xo  
 
 
 
