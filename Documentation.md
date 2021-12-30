@@ -158,8 +158,8 @@ gwater.SetConfig("viscosity", 10)
 
 
 ## EXAMPLES OF SPAWNCUBE AND SPAWNCUBEEXACT:
-1. gwater.SpawnCube(pos, Vector(2, 2, 2), gwater.GetRadius(), Vector())
-2. gwater.SpawnCubeExact(pos, Vector(2, 2, 2), gwater.GetRadius(), Vector())
+1. `gwater.SpawnCube(pos, Vector(2, 2, 2), gwater.GetRadius(), Vector())`
+2. `gwater.SpawnCubeExact(pos, Vector(2, 2, 2), gwater.GetRadius(), Vector())`
 (Vector(2, 2, 2) is the size)
 (Vector(1, 1, 10) would spawn a rectangle with 1x1 size and 10 units tall)
 (x is the center, o is particles created from func)
@@ -178,8 +178,10 @@ xo
 
 
 ## SIMPLE EXAMPLE
---Spawns a constant viscous liquid at your position
-gwater.SetConfig("viscosity", 50)
-hook.Add("Think", "lol", function()
-	gwater.SpawnParticle(LocalPlayer():GetPos(), Vector())
-end)
+```lua
+--Spawns a constant viscous liquid at your position  
+gwater.SetConfig("viscosity", 50)  
+hook.Add("Think", "lol", function()  
+	gwater.SpawnParticle(LocalPlayer():GetPos(), Vector())  
+end)  
+```
