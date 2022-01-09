@@ -29,6 +29,9 @@ Removes every single particle, and sets the particle count to 0.
 Sets the radius of all particles to `radius`.  
 Due to the way Nvidia's FleX library works, all particles share the same radius.
 
+## gwater.CleanLostParticles()
+Cleans particles falling into the void
+
 ## gwater.DeleteSimulation() 
 Cleans all internal data buffers and invalidates the water simulation.  
 Preferably, you shouldn't use this, unless you're running this just before the game closes.
@@ -121,7 +124,7 @@ Returns the simulation gravity in form of a directional vector.
 # DEPRECATED / INTERNAL FUNCTIONS (They exist, but you probably shouldn't use them)
 
 ## int gwater.RenderParticles()
-This function renders all of the particles and returns the total amount of particles.  
+This function renders all of the particles and returns the total amount of particles rendered.  
 (You shouldn't use this, as it is used already by the addon)
 
 ## bool gwater.AddConvexMesh(Table verts, Vector boxMin, Vector boxMax, Vector pos, Angle ang)
