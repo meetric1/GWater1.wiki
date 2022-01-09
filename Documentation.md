@@ -153,7 +153,7 @@ Its purpose is to configure things about the simulation such as its FPS, but the
 
 
 
---- EXAMPLES ---
+# EXAMPLES #
 
 ## EXAMPLE OF SETCONFIG
 This sets the viscosity of the water to 10.
